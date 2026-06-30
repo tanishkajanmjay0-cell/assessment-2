@@ -1,0 +1,142 @@
+       body {
+            padding: 10px;
+            margin: 10px;
+            text-align: center;
+            background-color: lavenderblush;
+            text-decoration: wavy;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            background-color: black;
+            color: aliceblue;
+            text-align: center;
+
+        }
+
+        nav {
+            display: flex;
+            gap: 100px;
+            padding: 10px;
+
+        }
+
+        nav a {
+            color: bisque;
+            text-decoration: none;
+        }
+
+        button {
+            border: none;
+            background-color: aquamarine;
+            color:black;
+            text-decoration: solid;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: blue;
+            transform: scale(1.05);
+        }
+
+        .logo {
+            font-size: 20px;
+            font-size: xx-large;
+        }
+
+        .task {
+            border: none;
+            color: white;
+            background-color: navy;
+        }
+
+        .ask {
+            color: navy;
+            background-color: white;
+            border-color: navy;
+        }
+
+        .flex {
+            display: flex;
+            justify-content: space-evenly;
+            background-color: azure;
+            padding: 30px;
+        }
+
+        .icon {
+
+            font-size: xx-large;
+        }
+
+
+
+        .card {
+
+            padding: 30px;
+            border: 2px solid black;
+            box-shadow: 0.4px 10px rgba(0, 0, 0, 0.3);
+            text-align: center;
+            border-radius: 10%;
+            background-color: lemonchiffon;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            padding: 20px;
+            
+
+        }
+        .about{
+            background-color: azure;
+        }
+
+        h3 {
+
+            font-size: xx-large;
+        }
+
+        footer {
+            display: flex;
+            border: 2px solid black;
+        }
+
+        .copy {
+            text-align: center;
+            background-color: grey;
+            color: bisque;
+        }
+
+        .box {
+            width: 33%;
+            padding: 15px;
+            background-color: black;
+            color: bisque;
+            text-align: justify;
+
+        }
+
+        @media (max-width:768px) {
+
+            header {
+                flex-direction: column;
+            }
+
+
+            .flex {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .flex img {
+                width: 100%;
+                height: auto;
+            }
+
+            .card {
+                font-display: inline-block;
+                width: 50%;
+            }
+        }
